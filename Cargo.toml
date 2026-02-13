@@ -1,0 +1,12 @@
+[package]
+name = "basic-lexer"
+version = "0.1.0"
+edition = "2024"
+description = "A basic lexer implementation to construct DSL parsers."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+unicode-ident = "1.0"
+
+[features]
+std = []
